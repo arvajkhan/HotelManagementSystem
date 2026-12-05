@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Playfair:ital,wght@0,400;0,700;1,400&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+    --color-primary: #2563EB;
+    --color-secondary: #FBBF24;
+}
+
+* {
+    font-family: 'Outfit', sans-serif;
+}
+
+.font-playfair {
+    font-family: 'Playfair', serif !important;
+}
